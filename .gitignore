@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+build/
+*.egg-info/
+opencode.json
+*.json.bak
